@@ -1,0 +1,5 @@
+import { IsDateString, IsInt, IsOptional, Min } from 'class-validator';
+export class CreateLoanDto {
+  @IsInt() @Min(1) book_id: number;
+  @IsOptional() @IsDateString() tanggal_pinjam?: string;
+}
